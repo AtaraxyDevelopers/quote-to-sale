@@ -1,6 +1,6 @@
 {
   "name": "@ataraxydevelopers/quote-to-sale",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "type": "module",
   "description": "Prepare clear quotations and export customer-ready HTML documents.",
